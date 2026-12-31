@@ -1,0 +1,45 @@
+Using only the "artcraft" MCP connection (no code or scripts), create a launch pack
+for Whirly, a chunky, multicoloured children's toy helicopter: a 15-second advert
+with music (1280 x 720) and a printable instruction leaflet. Save everything in
+/work/whirly.
+The look: glossy plastic with rounded edges, on a pale blue background with soft
+shadows. Red egg-shaped body, light blue canopy, yellow tail, blue fin, green
+skids, a yellow star, and four rotor blades in different colours.
+The advert:
+1. A white-on-blue blueprint with dimensions draws itself (3 s).
+2. The parts fly in one by one and snap together on a wooden landing base marked
+   with an H. The rotors spin up, then it lifts off, hovers and flies away (9 s).
+3. WHIRLY pops in one coloured letter at a time, with the tagline
+   "Snap it. Spin it. Fly it." (3.5 s)
+Music: original, bright and bouncy, like a toy piano. Add a click as each part snaps
+on, a rising whirr as the rotors spin up, and a final chord on the tagline.
+The leaflet: two A4 pages. Page 1 has the name, a large picture of the finished toy
+and a picture of every part. Page 2 shows the build in 4 to 6 numbered steps, with
+very few words.
+Which app does what:
+- cadcraft: the dimensioned side view (DWG), plus an outline of each flat part
+- photocraft: the end card as a layered PSD, each letter on its own text layer
+- materialcraft: the wood texture
+- effectcraft: the 3D helicopter, the animation, and still pictures for the leaflet
+- loopcraft: the music and sound effects, exported as WAV
+- filmcraft: join the shots with short dissolves, add the sound, then export an MP4
+  and an editable timeline
+- designcraft: the leaflet, as a print-ready PDF with 3 mm bleed
+How to reach the apps:
+- Start with craft_list_apps, search one app at a time with craft_find_tools, check a
+  tool's settings with craft_describe_tool, then run it with craft_call_tool.
+- Look up each command before using it. Don't guess.
+- The apps can't see each other's open work. Save to /work/whirly from one app, then
+  open that file in the next.
+How to work:
+- Build the whole helicopter first. Fix gaps, floating parts or wrong colours, then
+  show me a picture and wait for my OK.
+- In effectcraft, create the 3D parts and lights first, then set thickness and rounded
+  edges in a separate step.
+- Finish the picture timing before writing the music, so the clicks match the snaps.
+- Keep the sound below clipping and exactly as long as the film.
+- Preview several moments of each shot, start renders in the background, and check
+  progress until they finish.
+- In filmcraft, use the clip IDs it gives you, and check each dissolve is there.
+- Look at both leaflet pages and fix any text that is cut off, overlapping or tiny.
+- Save each project as you finish a stage, and list every file at the end.

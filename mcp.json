@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "artcraft": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "--network", "none", "--tmpfs", "/tmp",
+        "-v", "/Users/dio/artcraft-out:/work", "-w", "/work",
+        "artcraft-mcp"]
+    }
+  }
+}

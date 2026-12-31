@@ -1,0 +1,21 @@
+{ "version": 1, "apps": [
+  {"id": "photocraft", "name": "PhotoCraft", "command": "/usr/local/bin/photocraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "lightcraft", "name": "LightCraft", "command": "/usr/local/bin/lightcraft-cli", "args": ["mcp", "--headless", "--library", "/work/lightcraft-library"]},
+  {"id": "vectorcraft", "name": "VectorCraft", "command": "/usr/local/bin/vectorcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "designcraft", "name": "DesignCraft", "command": "/usr/local/bin/designcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "wordcraft", "name": "WordCraft", "command": "/usr/local/bin/wordcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "deckcraft", "name": "DeckCraft", "command": "/usr/local/bin/deckcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "gridcraft", "name": "GridCraft", "command": "/usr/local/bin/gridcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "pdfcraft", "name": "PdfCraft", "command": "/usr/local/bin/pdfcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "figcraft", "name": "FigCraft", "command": "/usr/local/bin/figcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work", "--automation-allow-server", "ws://figcraft-server:47900/"]},
+  {"id": "cadcraft", "name": "CADCraft", "command": "/usr/local/bin/cadcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "materialcraft", "name": "MaterialCraft", "command": "/usr/local/bin/materialcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "texturecraft", "name": "TextureCraft", "command": "/usr/local/bin/texturecraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "effectcraft", "name": "EffectCraft", "command": "/usr/local/bin/effectcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "filmcraft", "name": "FilmCraft", "command": "/usr/local/bin/filmcraft-cli", "args": ["mcp", "--headless"]},
+  {"id": "anicraft", "name": "AniCraft", "command": "/usr/local/bin/anicraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "loopcraft", "name": "LoopCraft", "command": "/usr/local/bin/loopcraft-cli", "args": ["mcp", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "soundcraft", "name": "SoundCraft", "command": "/usr/local/bin/soundcraft-cli", "args": ["mcp", "--headless", "--automation-read-root", "/work", "--automation-write-root", "/work"]},
+  {"id": "stencilcraft", "name": "StencilCraft", "command": "/usr/local/bin/stencilcraft-cli", "args": ["mcp"]},
+  {"id": "craft-anything", "name": "Craft Anything", "command": "/usr/local/bin/craft-anything-cli", "args": ["mcp"]}
+] }
